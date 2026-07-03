@@ -1,0 +1,4 @@
+{"timestamp": "2026-07-03T09:25:27.749654+00:00", "actor": "local-user", "action": "report_generated", "payload": {"report_type": "portfolio_registry_xlsx", "rows": 4}}
+{"timestamp": "2026-07-03T09:26:07.298927+00:00", "actor": "local-user", "action": "report_generated", "payload": {"report_type": "portfolio_registry_xlsx", "rows": 4}}
+{"timestamp": "2026-07-03T14:51:34.348301+00:00", "actor": "local-user", "action": "report_generated", "payload": {"report_type": "portfolio_registry_xlsx", "rows": 4}}
+{"timestamp": "2026-07-03T14:53:37.395417+00:00", "actor": "local-user", "action": "report_generated", "payload": {"report_type": "portfolio_registry_xlsx", "rows": 4}}

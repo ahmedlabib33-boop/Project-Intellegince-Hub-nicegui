@@ -1,0 +1,8 @@
+{
+  "app_name": "Project Intelligence Hub",
+  "streamlit_url": "https://samco-mob-intelligence-dashboard.streamlit.app",
+  "url_type": "stable_streamlit_cloud",
+  "android_status": "Native Android WebView APK",
+  "ios_free_app_route": "PWA/Add to Home Screen via Safari",
+  "ios_native_ipa_status": "Not generated"
+}
